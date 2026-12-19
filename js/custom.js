@@ -1,12 +1,8 @@
 // ================= 随机背景 API 列表 =================
 const backgroundAPIs = [
-  'https://play.pmoze.top:1145/api/image',
-  'https://play.pmoze.top:1145/api/image?type=c',
-  'https://play.pmoze.top:1145/api/image?type=f',
-  'https://play.pmoze.top:1145/api/image?type=s',
   'https://uapis.cn/api/v1/random/image?category=furry&type=4k',
   'https://uapis.cn/api/v1/random/image?category=furry&type=z4k',
-  'https://uapis.cn/api/v1/random/image?category=furry&type=s4k',
+  'https://api.furry.ist/furry-img/',
   'https://uapis.cn/api/v1/random/image?category=furry&type=szs8k'
 ];
 
@@ -164,3 +160,4 @@ if (window.innerWidth <= 768) {
     }, 200);
   });
 }
+
