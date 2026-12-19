@@ -1,0 +1,196 @@
+/* =========================================
+   SCP / Backrooms 档案风格样式
+   适用于带有 post_class: scp-archive 的文章
+   自动覆盖全站毛玻璃效果，提供档案专用视觉
+   ========================================= */
+
+/* ---------- 全局作用域 ---------- */
+.scp-archive {
+    font-family: 'Courier New', 'Consolas', 'Monaco', monospace;
+    color: #c0c0c0;
+    background-color: #0a0c0f; /* 底层备用色，实际由 #board 覆盖 */
+}
+
+/* ---------- 覆盖 #board 毛玻璃卡片 ---------- */
+.scp-archive #board {
+    /* 彻底移除毛玻璃效果 */
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    /* 纯色档案背景 */
+    background: #0a0c0f !important;
+    /* 去除圆角和阴影，更接近文档 */
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    /* 增加内边距，模拟纸张留白 */
+    padding: 2rem 2rem 3rem 2rem !important;
+    /* 可选边框，模拟档案边缘 */
+    border: 1px solid #2a2e35 !important;
+    margin: 0 auto !important;
+}
+
+/* ---------- 覆盖 #toc 目录样式 ---------- */
+.scp-archive #toc {
+    backdrop-filter: none !important;
+    background: #111417 !important;
+    border-left: 3px solid #8b0000 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 1rem 1.5rem !important;
+    color: #b0b0b0;
+}
+
+.scp-archive #toc a {
+    color: #c0c0c0;
+    text-decoration: none;
+    border-bottom: 1px dotted #8b0000;
+}
+.scp-archive #toc a:hover {
+    color: #ff9999;
+}
+
+/* ---------- 档案头部组件 ---------- */
+.scp-header {
+    border-bottom: 2px solid #8b0000;
+    margin-bottom: 2rem;
+    padding-bottom: 0.75rem;
+}
+.scp-item-number {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #8b0000;
+    letter-spacing: 2px;
+    font-family: monospace;
+}
+.scp-class {
+    font-size: 1.2rem;
+    color: #ffcc66;
+    margin-top: 0.2rem;
+}
+
+/* ---------- 警告框 / 等级标签 ---------- */
+.scp-warning {
+    background-color: #2a0000;
+    border-left: 4px solid #ff0000;
+    padding: 0.5rem 1rem;
+    margin: 1rem 0;
+    font-weight: bold;
+    color: #ff9999;
+    font-family: monospace;
+}
+.scp-warning::before {
+    content: "⚠ ";
+    font-weight: bold;
+}
+
+/* ---------- 信息遮蔽（黑条） ---------- */
+.redacted {
+    background-color: #000000;
+    color: #000000;
+    padding: 0 0.2rem;
+    transition: all 0.2s;
+    cursor: default;
+}
+.redacted:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+/* ---------- 引用块（档案摘录） ---------- */
+.scp-archive blockquote {
+    background-color: #111417;
+    border-left: 3px solid #8b0000;
+    padding: 0.8rem 1.2rem;
+    font-style: italic;
+    margin: 1rem 0;
+    color: #c0c0c0;
+}
+
+/* ---------- 表格（收容措施等） ---------- */
+.scp-archive table,
+.scp-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+.scp-archive th,
+.scp-archive td,
+.scp-table th,
+.scp-table td {
+    border: 1px solid #2a2e35;
+    padding: 0.5rem;
+    text-align: left;
+}
+.scp-archive th,
+.scp-table th {
+    background-color: #1a1e24;
+    color: #ffcc88;
+}
+
+/* ---------- 代码块（终端风格） ---------- */
+.scp-archive .highlight,
+.scp-archive pre {
+    background: #000000 !important;
+    border: 1px solid #2a2e35;
+    border-radius: 0 !important;
+    padding: 1rem;
+    font-family: 'Courier New', monospace;
+}
+
+/* ---------- 标题样式 ---------- */
+.scp-archive h1,
+.scp-archive h2,
+.scp-archive h3,
+.scp-archive h4,
+.scp-archive h5,
+.scp-archive h6 {
+    color: #ffcc88;
+    font-weight: normal;
+    border-bottom: 1px solid #2a2e35;
+    padding-bottom: 0.3rem;
+}
+.scp-archive h1 {
+    font-size: 1.8rem;
+    color: #ff9966;
+}
+.scp-archive h2 {
+    font-size: 1.5rem;
+    border-left: 4px solid #8b0000;
+    padding-left: 1rem;
+}
+
+/* ---------- 链接样式 ---------- */
+.scp-archive a {
+    color: #ff9999;
+    text-decoration: none;
+    border-bottom: 1px dotted #8b0000;
+}
+.scp-archive a:hover {
+    color: #ffcc99;
+    border-bottom: 1px solid #ff6666;
+}
+
+/* ---------- 列表样式 ---------- */
+.scp-archive ul,
+.scp-archive ol {
+    padding-left: 1.5rem;
+}
+.scp-archive li {
+    margin: 0.5rem 0;
+}
+
+/* ---------- 响应式适配 ---------- */
+@media (max-width: 768px) {
+    .scp-archive #board {
+        padding: 1rem !important;
+        margin: 0 !important;
+        border-radius: 0 !important;
+    }
+    .scp-archive #toc {
+        margin-top: 1rem;
+        position: relative !important;
+        top: 0 !important;
+    }
+    .scp-item-number {
+        font-size: 1.4rem;
+    }
+}

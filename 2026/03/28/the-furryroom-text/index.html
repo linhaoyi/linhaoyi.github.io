@@ -1,0 +1,976 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/fluid.png">
+  <link rel="icon" href="/img/fluid.png">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#F15603">
+  <meta name="author" content="yilin">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="&#x2F;* &#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D; SCP档案风格 + 修正背景与统一色调 &#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D; *&#x2F;   &#x2F;* 1. 全局强制统一背景：让所有区域都使用半透明黑底，消除深浅差异 *&#x2F;   html, body {     margin: 0;     padding: 0;     min-height: 100vh;     background-color: #0a0c0f !importan">
+<meta property="og:type" content="article">
+<meta property="og:title" content="backroom">
+<meta property="og:url" content="https://linhaoyi.github.io/2026/03/28/the-furryroom-text/index.html">
+<meta property="og:site_name" content="yilin&#39;s blog">
+<meta property="og:description" content="&#x2F;* &#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D; SCP档案风格 + 修正背景与统一色调 &#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D; *&#x2F;   &#x2F;* 1. 全局强制统一背景：让所有区域都使用半透明黑底，消除深浅差异 *&#x2F;   html, body {     margin: 0;     padding: 0;     min-height: 100vh;     background-color: #0a0c0f !importan">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-03-27T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-04-03T14:17:26.776Z">
+<meta property="article:author" content="yilin">
+<meta name="twitter:card" content="summary_large_image">
+  
+  
+  
+  <title>backroom - yilin&#39;s blog</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+  
+<link rel="stylesheet" href="/css/custom.css">
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"linhaoyi.github.io","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":75,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+
+  
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>yilin&#39;s blog</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/" target="_self">
+                <i class="iconfont icon-category-fill"></i>
+                <span>分类</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/" target="_self">
+                <i class="iconfont icon-tags-fill"></i>
+                <span>标签</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>关于</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/links/" target="_self">
+                <i class="iconfont icon-link-fill"></i>
+                <span>友链</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/jquery') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="backroom"></span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2026-03-28 00:00" pubdate>
+          2026年3月28日 凌晨
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          1.1k 字
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          10 分钟
+        
+      </span>
+    
+
+    
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+</div>
+
+  </header>
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <h1 id="seo-header">backroom</h1>
+            
+            
+              <div class="markdown-body">
+                
+                <style>
+  /* ========== SCP档案风格 + 修正背景与统一色调 ========== */
+  /* 1. 全局强制统一背景：让所有区域都使用半透明黑底，消除深浅差异 */
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #0a0c0f !important;          /* 备用底色 */
+    background-image: none !important;
+  }
+
+  /* 背景图片层：全屏覆盖，居中，不重复 */
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* 替换为您的图片 URL */
+    background-image: url(/img/fm.jpg);
+    background-size: cover;          /* 覆盖全屏，保持比例 */
+    background-position: center;     /* 居中 */
+    background-repeat: no-repeat;    /* 不重复 */
+    opacity: 0.4;                    /* 控制透出程度 */
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* 扫描线动画（保持） */
+  body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.2) 0px,
+      rgba(0, 0, 0, 0.2) 2px,
+      transparent 2px,
+      transparent 6px
+    );
+    pointer-events: none;
+    z-index: 1;
+    animation: scanlines 8s linear infinite;
+  }
+
+  @keyframes scanlines {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(4px); }
+  }
+
+  /* 噪点层（可选） */
+  .noise-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: repeating-radial-gradient(circle at 20% 30%, rgba(0,0,0,0.1), rgba(0,0,0,0.1) 2px, transparent 2px, transparent 4px);
+    pointer-events: none;
+    z-index: 2;
+    opacity: 0.2;
+    animation: noise 0.2s steps(2) infinite;
+  }
+
+  @keyframes noise {
+    0% { opacity: 0.1; transform: translate(0, 0); }
+    100% { opacity: 0.3; transform: translate(1px, -1px); }
+  }
+
+  /* 2. 强制统一所有主要容器的背景色（消除上下深浅差异） */
+  body, #board, #toc, header, footer, .navbar, .sidebar, .footer, .page-header, .page-footer {
+    background-color: rgba(10, 12, 15, 0.85) !important;
+    background-image: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  /* 针对可能存在的其他容器 */
+  .container, .main-inner, .content, .post-block, .post-body {
+    background: transparent !important;
+  }
+
+  /* 核心内容区 #board 微调：确保半透明且边框可见 */
+  #board {
+    background: rgba(10, 12, 15, 0.85) !important;
+    border: 1px solid #2a2e35 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 2rem 2rem 3rem 2rem !important;
+    margin: 20px auto !important;
+    position: relative;
+    z-index: 3;
+  }
+
+  /* 目录区 */
+  #toc {
+    background: rgba(17, 20, 23, 0.9) !important;
+    border-left: 3px solid #8b0000 !important;
+  }
+
+  /* 3. 标题、文字、链接等保持不变（沿用之前） */
+  body.scp-archive,
+  .scp-archive {
+    font-family: 'Courier New', 'Consolas', monospace;
+    color: #c0c0c0 !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: #ffcc88 !important;
+    font-weight: normal !important;
+    border-bottom: 1px solid #2a2e35 !important;
+    padding-bottom: 0.3rem !important;
+  }
+  h1 {
+    font-size: 1.8rem !important;
+    color: #ff9966 !important;
+  }
+  h2 {
+    border-left: 4px solid #8b0000 !important;
+    padding-left: 1rem !important;
+  }
+  a {
+    color: #ff9999 !important;
+    text-decoration: none !important;
+    border-bottom: 1px dotted #8b0000 !important;
+  }
+  a:hover {
+    color: #ffcc99 !important;
+    border-bottom: 1px solid #ff6666 !important;
+  }
+  blockquote {
+    background-color: rgba(17, 20, 23, 0.8) !important;
+    border-left: 3px solid #8b0000 !important;
+    padding: 0.8rem 1.2rem !important;
+    font-style: italic !important;
+    margin: 1rem 0 !important;
+    color: #c0c0c0 !important;
+  }
+  pre, .highlight {
+    background: #000000 !important;
+    border: 1px solid #2a2e35 !important;
+    border-radius: 0 !important;
+    padding: 1rem !important;
+  }
+  table, .scp-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+  }
+  th, td, .scp-table th, .scp-table td {
+    border: 1px solid #2a2e35 !important;
+    padding: 0.5rem !important;
+    text-align: left !important;
+  }
+  th, .scp-table th {
+    background-color: #1a1e24 !important;
+    color: #ffcc88 !important;
+  }
+
+  /* 档案专用组件 */
+  .scp-header {
+    border-bottom: 2px solid #8b0000;
+    margin-bottom: 2rem;
+    padding-bottom: 0.75rem;
+  }
+  .scp-item-number {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #8b0000;
+    letter-spacing: 2px;
+  }
+  .scp-class {
+    font-size: 1.2rem;
+    color: #ffcc66;
+    margin-top: 0.2rem;
+  }
+  .scp-warning {
+    background-color: rgba(42, 0, 0, 0.8);
+    border-left: 4px solid #ff0000;
+    padding: 0.5rem 1rem;
+    margin: 1rem 0;
+    font-weight: bold;
+    color: #ff9999;
+  }
+  .scp-warning::before {
+    content: "⚠ ";
+  }
+  .redacted {
+    background-color: #000000;
+    color: #000000;
+    padding: 0 0.2rem;
+    transition: all 0.2s;
+    cursor: default;
+  }
+  .redacted:hover {
+    background-color: #333;
+    color: #fff;
+  }
+
+  /* 媒体元素样式 */
+  .scp-archive img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #2a2e35;
+    filter: grayscale(30%) contrast(1.1) brightness(0.95);
+    transition: all 0.3s ease;
+  }
+  .scp-archive img:hover {
+    filter: grayscale(0%) contrast(1.2) brightness(1);
+    border-color: #8b0000;
+  }
+  .scp-archive audio, .scp-archive video {
+    width: 100%;
+    margin: 1rem 0;
+    border: 2px solid #2a2e35;
+    filter: sepia(0.5) contrast(0.9);
+  }
+  .scp-archive iframe {
+    border: 2px solid #2a2e35;
+    filter: grayscale(30%);
+  }
+
+  /* 响应式：移动端减弱动画 */
+  @media (max-width: 768px) {
+    body::after {
+      animation: none;
+    }
+    .noise-overlay {
+      animation: none;
+    }
+    #board {
+      padding: 1rem !important;
+    }
+    .scp-item-number {
+      font-size: 1.4rem;
+    }
+  }
+</style>
+
+<script>
+  (function() {
+    function applySCP() {
+      // 隐藏原有背景层（如果有）
+      var bg = document.getElementById('dynamic-bg');
+      if (bg) bg.style.display = 'none';
+
+      // 强制 #board 样式（避免被后续脚本覆盖）
+      var board = document.getElementById('board');
+      if (board) {
+        board.style.cssText = '';
+        board.style.setProperty('backdrop-filter', 'none', 'important');
+        board.style.setProperty('-webkit-backdrop-filter', 'none', 'important');
+        board.style.setProperty('background', 'rgba(10, 12, 15, 0.85)', 'important');
+        board.style.setProperty('background-image', 'none', 'important');
+        board.style.setProperty('border-radius', '0', 'important');
+        board.style.setProperty('box-shadow', 'none', 'important');
+        board.style.setProperty('padding', '2rem', 'important');
+        board.style.setProperty('border', '1px solid #2a2e35', 'important');
+      }
+
+      // 强制统一所有主要区域的背景
+      var elements = document.querySelectorAll('header, footer, .navbar, .sidebar, .footer, .page-header, .page-footer');
+      for (var i = 0; i < elements.length; i++) {
+        elements[i].style.setProperty('background', 'rgba(10, 12, 15, 0.85)', 'important');
+        elements[i].style.setProperty('background-image', 'none', 'important');
+      }
+
+      // 添加档案类
+      document.body.classList.add('scp-archive');
+      document.body.style.backgroundColor = '#0a0c0f';
+      document.body.style.backgroundImage = 'none';
+
+      // 添加噪点层（如果不存在）
+      if (!document.querySelector('.noise-overlay')) {
+        var noiseDiv = document.createElement('div');
+        noiseDiv.className = 'noise-overlay';
+        document.body.appendChild(noiseDiv);
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', applySCP);
+    } else {
+      applySCP();
+    }
+    setTimeout(applySCP, 200);
+    setTimeout(applySCP, 800);
+  })();
+</script>
+
+
+<div class="scp-header">
+    <div class="scp-item-number">项目编号：SCP-CN-XXXX</div>
+    <div class="scp-class">项目等级：Euclid</div>
+</div>
+
+<div class="scp-warning">
+    ⚠ 警告：未经授权访问将被追踪并处理 ⚠
+</div>
+
+<p><strong>特殊收容措施：</strong><br>SCP-CN-XXXX 需被收容于……[数据删除]</p>
+<p><strong>描述：</strong><br>该实体表现为……<span class="redacted">████████</span> 无法被常规设备记录。</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>发现地点</td>
+<td>未知层级</td>
+</tr>
+<tr>
+<td>危险等级</td>
+<td><span style="color:#ff6666">高</span></td>
+</tr>
+<tr>
+<td>这是个测试页</td>
+<td></td>
+</tr>
+</tbody></table>
+
+                
+              </div>
+            
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>backroom</div>
+      <div>https://linhaoyi.github.io/2026/03/28/the-furryroom-text/</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>作者</div>
+          <div>yilin</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>发布于</div>
+          <div>2026年3月28日</div>
+        </div>
+      
+      
+      
+        <div class="license-meta-item">
+          <div>许可协议</div>
+          <div>
+            
+              
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                    <i class="iconfont icon-cc-by"></i>
+                  </span>
+                </a>
+              
+            
+          </div>
+        </div>
+      
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+            </div>
+
+            
+  
+  
+    <article id="comments" lazyload>
+      
+  <script type="text/javascript">
+    Fluid.utils.loadComments('#comments', function() {
+      var light = 'gruvbox-dark';
+      var dark = 'gruvbox-dark';
+      var schema = document.documentElement.getAttribute('data-user-color-scheme');
+      if (schema === 'dark') {
+        schema = dark;
+      } else {
+        schema = light;
+      }
+      window.UtterancesThemeLight = light;
+      window.UtterancesThemeDark = dark;
+      var s = document.createElement('script');
+      s.setAttribute('src', 'https://utteranc.es/client.js');
+      s.setAttribute('repo', 'linhaoyi/comment-for-hexo');
+      s.setAttribute('issue-term', 'pathname');
+      
+      s.setAttribute('label', 'utterances');
+      
+      s.setAttribute('theme', schema);
+      s.setAttribute('crossorigin', 'anonymous');
+      document.getElementById('comments').appendChild(s);
+    })
+  </script>
+  <noscript>Please enable JavaScript to view the comments</noscript>
+
+
+    </article>
+  
+
+
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="margin-left: -1rem">
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>目录</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    window.tocbot.init(Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc));
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/5.0.0/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  <script  src="/js/local-search.js" ></script>
+
+
+
+
+  
+<script src="/js/custom.js"></script>
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+</body>
+</html>

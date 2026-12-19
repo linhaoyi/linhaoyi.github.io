@@ -1,0 +1,68 @@
+/* 无任何 background-image 预设 */
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-color: #1a1a1a; /* 与 JS 中的底色一致 */
+}
+
+/* 其他毛玻璃样式保持不变 */
+:root {
+  --glass-blur: 12px;
+  --toc-blur: 12px;
+  --mobile-blur: 8px;
+}
+
+#board {
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(150%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(150%);
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  padding: 20px;
+  margin: 15px auto;
+}
+
+[data-user-color-scheme='dark'] #board {
+  background: rgba(30, 30, 40, 0.4) !important;
+}
+
+#toc {
+  -webkit-backdrop-filter: blur(var(--toc-blur));
+  backdrop-filter: blur(var(--toc-blur));
+  background: rgba(255, 255, 255, 0.15) !important;
+  border-radius: 12px;
+  padding: 15px;
+  top: 6rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+[data-user-color-scheme='dark'] #toc {
+  background: rgba(40, 40, 55, 0.4) !important;
+}
+
+@media (max-width: 768px) {
+  #board {
+    --glass-blur: var(--mobile-blur);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    margin: 8px;
+    padding: 15px;
+    border-radius: 12px;
+  }
+  
+  #toc {
+    -webkit-backdrop-filter: blur(var(--mobile-blur));
+    backdrop-filter: blur(var(--mobile-blur));
+    position: relative !important;
+    top: 0 !important;
+    margin-top: 20px;
+    width: 100%;
+  }
+}
+
+.highlight {
+  background: rgba(0, 0, 0, 0.2) !important;
+  border-radius: 8px;
+  padding: 12px;
+}
