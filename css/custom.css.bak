@@ -1,68 +1,219 @@
-/* 无任何 background-image 预设 */
+/* ================= 1. 基础底色与动态背景层 ================= */
+:root {
+  --bg-base: #1a1a1a;
+  --glass-bg: rgba(18, 20, 28, 0.45);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-blur: 14px;
+}
+
+html {
+  background-color: var(--bg-base) !important;
+}
+
 body {
   min-height: 100vh;
-  margin: 0;
-  padding: 0;
-  background-color: #1a1a1a; /* 与 JS 中的底色一致 */
+  background-color: transparent !important;
+  background-image: none !important;
 }
 
-/* 其他毛玻璃样式保持不变 */
-:root {
-  --glass-blur: 12px;
-  --toc-blur: 12px;
-  --mobile-blur: 8px;
+#dynamic-bg {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: -1 !important;
+  background-color: var(--bg-base);
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+  pointer-events: none !important;
+  opacity: 0;
+  transition: opacity 0.6s ease;
 }
 
-#board {
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(150%);
-  backdrop-filter: blur(var(--glass-blur)) saturate(150%);
-  background: rgba(255, 255, 255, 0.12) !important;
-  border-radius: 16px;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
-  padding: 20px;
-  margin: 15px auto;
+#dynamic-bg::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 12, 18, 0.32) 0%,
+    rgba(10, 12, 18, 0.52) 100%
+  );
+  pointer-events: none;
 }
 
-[data-user-color-scheme='dark'] #board {
-  background: rgba(30, 30, 40, 0.4) !important;
+/* ================= 2. 只清背景，绝不写 position / z-index ================= */
+#main,
+.site-main,
+#leftbar-region,
+#rightbar-region,
+.site-shell {
+  background-color: transparent !important;
+  background-image: none !important;
 }
 
-#toc {
-  -webkit-backdrop-filter: blur(var(--toc-blur));
-  backdrop-filter: blur(var(--toc-blur));
-  background: rgba(255, 255, 255, 0.15) !important;
-  border-radius: 12px;
-  padding: 15px;
-  top: 6rem;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+/* ================= 3. 覆盖 Stellar 语义变量 ================= */
+:root,
+:root[data-theme='dark'],
+:root[data-theme='light'],
+:root:not([data-theme]) {
+  --card: var(--glass-bg) !important;
+  --block: var(--glass-bg) !important;
+  --bg-a75: transparent !important;
 }
 
-[data-user-color-scheme='dark'] #toc {
-  background: rgba(40, 40, 55, 0.4) !important;
+/* ================= 4. 文章卡片毛玻璃 ================= */
+.post-card,
+.post-card.hero,
+.post-card.post,
+.wiki-card,
+.widget-wrapper {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(var(--glass-blur)) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(150%) !important;
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.24) !important;
+}
+
+/* 如果卡片实心背景来自伪元素，一并清掉 */
+.post-card::before,
+.post-card::after,
+.post-card.hero::before,
+.post-card.hero::after {
+  background: transparent !important;
+}
+
+/* ================= 5. 代码块 ================= */
+.highlight,
+pre {
+  background: rgba(0, 0, 0, 0.32) !important;
+  border-radius: 10px;
+}
+
+/* ================= 6. 移动端 ================= */
+@media (max-width: 768px) {
+  :root {
+    --glass-blur: 10px;
+  }
+}
+
+cat >> source/css/custom.css <<'EOF'
+
+/* ===== 社交页卡片 ===== */
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 12px 0;
+}
+
+.social-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(18, 20, 28, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(12px) saturate(150%);
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
+  color: #e8eaf0 !important;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.social-card:hover {
+  transform: translateY(-2px);
+  background: rgba(28, 32, 44, 0.62);
+}
+
+.social-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.social-info {
+  min-width: 0;
+}
+
+.social-title {
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.social-desc {
+  font-size: 12px;
+  opacity: 0.75;
+  margin-top: 2px;
+}
+
+/* QQ 卡片单独处理二维码 */
+.social-qq {
+  flex-wrap: wrap;
+  cursor: default;
+}
+
+.social-qr-link {
+  margin-left: auto;
+}
+
+.social-qr-link img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: block;
 }
 
 @media (max-width: 768px) {
-  #board {
-    --glass-blur: var(--mobile-blur);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
-    margin: 8px;
-    padding: 15px;
-    border-radius: 12px;
-  }
-  
-  #toc {
-    -webkit-backdrop-filter: blur(var(--mobile-blur));
-    backdrop-filter: blur(var(--mobile-blur));
-    position: relative !important;
-    top: 0 !important;
-    margin-top: 20px;
-    width: 100%;
+  .social-grid {
+    grid-template-columns: 1fr;
   }
 }
+/* ===== 关于页头部 ===== */
+.about-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 8px 0 20px;
+}
 
-.highlight {
-  background: rgba(0, 0, 0, 0.2) !important;
-  border-radius: 8px;
-  padding: 12px;
+.about-avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.about-name {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.about-bio {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+@media (max-width: 768px) {
+  .about-header {
+    flex-direction: column;
+    text-align: center;
+  }
 }

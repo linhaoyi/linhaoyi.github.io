@@ -1,0 +1,6 @@
+---
+title: 友链
+active_menu: friends
+---
+
+{% friends links %}
